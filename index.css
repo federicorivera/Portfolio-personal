@@ -1,0 +1,467 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Share+Tech+Mono&display=swap");
+
+/* Reset estilos */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  cursor: url(./assets/cursor.png), auto;
+}
+
+a:hover,
+.bi,
+.main__form .btn,
+img {
+  cursor: url(./assets/left-click.png), auto;
+}
+
+/* Variables */
+
+:root {
+  --primary-color: #0040ff;
+  --secondary-color: #5c83f7;
+}
+
+/* Header */
+.header__logo {
+  width: 100px;
+}
+
+.navbar-toggler {
+  width: 60px;
+}
+
+.nav-link {
+  color: #c1c1c1;
+  font-weight: 700;
+  transition: color 0.2s ease-in;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+}
+
+/* Main inicio */
+.main__container__inicio {
+  background-image: url(./assets/HOME-ICARO-WEB.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main__container__inicio-row {
+  animation: moverContainer 2s ease-out forwards;
+}
+
+.main__container__inicio h1 {
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.main__container__inicio span {
+  display: inline-block;
+  line-height: 4.5rem;
+  font-size: 3rem;
+  color: var(--primary-color);
+  animation: moverNombre 4s infinite;
+}
+
+.btn-cv {
+  color: #ffffff;
+  font-weight: bold;
+  background-color: var(--primary-color);
+  transition: background-color 1s ease-in-out;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+  width: 40%;
+  padding: 8px;
+
+  font-size: 1.1rem;
+}
+
+.btn-cv:hover {
+  background-color: var(--secondary-color);
+  color: #c1c1c1;
+}
+
+/* Main tecnologias */
+.main__skills__titulo,
+.main__proyectos__titulo {
+  margin: 40px 0;
+}
+
+/*Main proyectos  */
+
+.main__proyectos-skills {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+
+.main__skills {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.main__skills__span {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  color: #7e7e7e;
+  font-weight: 800;
+  text-align: start;
+  width: 80%;
+}
+
+.main__skill__container {
+  background-color: var(--primary-color);
+  width: 80%;
+  color: #ffff;
+  border-radius: 15px;
+  margin-bottom: 50px;
+}
+
+.main__skill__container__progressUno {
+  background-color: var(--secondary-color);
+  width: 90%;
+  overflow: hidden;
+  padding-left: 10px;
+  border-radius: 15px;
+  animation: barProgress 4s ease-in;
+}
+
+.main__skill__container__progressDos {
+  background-color: var(--secondary-color);
+  width: 80%;
+  overflow: hidden;
+  padding-left: 10px;
+  border-radius: 15px;
+  animation: barProgressDos 4s ease-in;
+}
+
+.main__skill__container__progressTres {
+  background-color: var(--secondary-color);
+  width: 75%;
+  overflow: hidden;
+  padding-left: 10px;
+  border-radius: 15px;
+  animation: barProgressTres 4s ease-in;
+}
+
+.main__skill__container__progressCuatro {
+  background-color: var(--secondary-color);
+  width: 65%;
+  overflow: hidden;
+  padding-left: 10px;
+  border-radius: 15px;
+  animation: barProgressCuatro 4s ease-in;
+}
+
+.main__proyectos__container-box {
+  width: 80%;
+  display: grid;
+  grid-template-areas:
+    "card-1 card-2 card-3"
+    "card-4 card-5 card-6";
+  gap: 40px 50px;
+  margin: auto;
+}
+
+.card-1 {
+  grid-area: card-1;
+}
+
+.card-2 {
+  grid-area: card-2;
+}
+
+.card-3 {
+  grid-area: card-3;
+}
+
+.card-4 {
+  grid-area: card-4;
+}
+
+.card-5 {
+  grid-area: card-5;
+}
+
+.card-6 {
+  grid-area: card-6;
+}
+
+.main__proyectos__card {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  background-color: #f4f4f4;
+  border: 1px solid #c1c1c1;
+  box-shadow: 20px 15px 10px #c1c1c1;
+  border-radius: 10px;
+  text-align: center;
+  gap: 1rem;
+  animation: moverCards 3s ease-out forwards;
+}
+
+.main__proyectos__container {
+  width: 100%;
+}
+
+.main__proyectos__container-img {
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.main__proyectos__container-box h4,
+p {
+  padding: 0 15px;
+}
+
+/* Main formulario */
+
+.main__form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  background-image: url(./assets/fondo-form.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.main__form__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid var(--primary-color);
+  border-radius: 20px;
+  margin: 40px 0;
+  box-shadow: 5px 2px 20px var(--primary-color);
+  background-color: rgb(43, 42, 42);
+  width: 600px;
+}
+
+.main__form__container__titulo {
+  padding: 10px 0;
+  color: #7e7e7e;
+}
+
+.main__form__container__box {
+  width: 100%;
+  color: #ffffff;
+}
+
+.main__form__container input {
+  background: inherit;
+  color: #ffffff;
+}
+
+.main__form__container input::placeholder,
+.main__form__container__box textarea::placeholder {
+  color: #ffffff;
+}
+
+.main__form__container__box textarea {
+  width: 100%;
+  height: 150px;
+  background: inherit;
+  color: #ffffff;
+}
+
+.form-check {
+  color: #ffffff;
+}
+
+.main__form__container .btn {
+  width: 70%;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 1s ease-in-out;
+}
+
+.main__form__container .btn:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Footer  */
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.footer__icons {
+  width: 30%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.footer__icons-items {
+  font-size: 1.5rem;
+  animation: moverIcons 3s infinite;
+}
+
+.footer__icons:hover {
+  color: var(--primary-color);
+}
+
+/* Animation */
+
+/*Main inicio nombre */
+@keyframes moverNombre {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/*Main inicio Container */
+@keyframes moverContainer {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/*Progress Tecnologias  */
+@keyframes barProgress {
+  0% {
+    width: 0%;
+  }
+  90% {
+    width: 90%;
+  }
+}
+
+@keyframes barProgressDos {
+  0% {
+    width: 0%;
+  }
+  80% {
+    width: 80%;
+  }
+}
+
+@keyframes barProgressTres {
+  0% {
+    width: 0%;
+  }
+  75% {
+    width: 75%;
+  }
+}
+
+@keyframes barProgressCuatro {
+  0% {
+    width: 0%;
+  }
+  65% {
+    width: 65%;
+  }
+}
+
+/* Proyectos */
+@keyframes moverCards {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Footer */
+@keyframes moverIcons {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Media query  */
+
+@media (max-width: 768px) {
+  .main__container__inicio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+  }
+
+  .main__container__inicio img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .main__container__inicio h1 {
+    text-align: center;
+    width: 100%;
+  }
+
+  .main__container__inicio .btn-cv {
+    margin-top: 1rem;
+    margin: auto;
+    width: 55%;
+  }
+
+  .main__proyectos__container-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 320px) {
+  .footer__icons {
+    gap: 1.5rem;
+    justify-content: center;
+  }
+
+  .main__container__inicio .btn-cv {
+    margin-top: 1rem;
+    margin: auto;
+    width: 70%;
+  }
+}
